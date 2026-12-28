@@ -2,9 +2,7 @@
 
 > 日期以 America/Los_Angeles 时区为准，最新日期置顶。
 
-目前尚未归档正式日报。新增日报后运行 python scripts/update-index.py 自动更新本索引。
-
 ## 日报列表
 
-<!-- DAILY_REPORTS_START -->
-<!-- DAILY_REPORTS_END -->
+- [2026-12-28｜AI前沿分析日报](reports/2026-12-28/README.md) — 严格过去24小时；10条选题信号、5个行业热点、3个跨领域创意；含封面图和来源核验表。
+
