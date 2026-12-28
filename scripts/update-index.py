@@ -9,7 +9,7 @@ REPORTS = ROOT / "reports"
 INDEX = ROOT / "INDEX.md"
 START = "<!-- DAILY_REPORTS_START -->"
 END = "<!-- DAILY_REPORTS_END -->"
-DATE_RE = re.compile(r"^\\d{4}-\\d{2}-\\d{2}$")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def main() -> None:
@@ -32,22 +32,22 @@ def main() -> None:
                 entries.append((folder.name, title))
 
     entries.sort(key=lambda item: item[0], reverse=True)
-    listing = "\\n".join(
+    listing = "\n".join(
         f"- [{date} — {title}](reports/{date}/README.md) · "
         f"[来源记录](reports/{date}/sources.md)"
         for date, title in entries
     ) or "暂无已归档日报。"
 
     current = INDEX.read_text(encoding="utf-8") if INDEX.exists() else (
-        "# 每日研究简报索引\\n\\n"
-        "> 日期以 America/Los_Angeles 时区为准，最新日期置顶。\\n\\n"
+        "# 每日研究简报索引\n\n"
+        "> 日期以 America/Los_Angeles 时区为准，最新日期置顶。\n\n"
     )
     if START not in current or END not in current:
         raise SystemExit(f"INDEX.md must contain {START} and {END} markers")
     before, rest = current.split(START, 1)
     _, after = rest.split(END, 1)
     INDEX.write_text(
-        before + START + "\\n" + listing + "\\n" + END + after,
+        before + START + "\n" + listing + "\n" + END + after,
         encoding="utf-8",
     )
     print(f"Indexed {len(entries)} report(s).")
