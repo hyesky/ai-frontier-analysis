@@ -1,21 +1,17 @@
-# 来源核验记录｜2026-12-28
+# 2026-12-28 来源与核查记录
 
-| 编号 | 文章 | 原始来源 | 来源性质与限制 |
-|---|---|---|---|
-| S1 | Gemini 密码分析护栏：AI 安全研究的边界正在变窄 | [链接](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 用攻击/防御案例对照，避免写成模型已能阻止所有破解。 |
-| S2 | Google AI Studio 想让任意编码 Agent 都能部署 | [链接](https://x.com/OfficialLoganK/status/2137237622418530322) | 核实测试范围和上线状态，做从提示词到部署的流程图。 |
-| S3 | NVIDIA 的下一场仗可能不止卖 GPU | [链接](https://x.com/ctnzr) | 区分个人表态、官方战略和已发布产品。 |
-| S4 | 一句“送我回家”，Grok 进入特斯拉驾驶场景 | [链接](https://x.com/elonmusk) | 核实车型、地区、版本；明确演示不等于普遍可用。 |
-| S5 | LastKV 想把 KV Cache 压到十分之一 | [链接](https://huggingface.co/papers/2612.40783) | 解释 KV Cache；把论文实验数字与商业部署结果分开。 |
-| S6 | AI Agent 之间“办婚礼”：自主行为和人类编排的界线 | [链接](https://x.com/MicahCarroll) | 核对原始对话、系统提示和人工干预，避免意识论断。 |
-| S7 | Hinton 主张禁止开放权重模型：权重真的收不回来吗 | [链接](https://www.reddit.com/) | 补齐 Hinton 原始演讲链接与完整语境；标明个人主张。 |
-| S8 | Claude Desktop 的 Umber Finch 风波：桌面 AI 为什么检查用户电脑 | [链接](https://github.com/LiteLoaderCC/claude-risk-control-report) | 区分研究者发现和公司回应，不使用未经证实的定性词。 |
-| S9 | Mistral Vibe 沙箱遭入侵：临时工作区并不临时 | [链接](https://mistral.ai/news/) | 以官方通知为准；勿推断攻击者读取了所有资料。 |
-| S10 | 5B 参数机器人模型 DM1-Flash 开放权重 | [链接](https://github.com/dexmal/opendm) | 用真实操作视频拆解感知、推理、动作和纠错；注明结果尚需独立验证。 |
+| 主题 | 一手/主要来源 | 日期与边界 |
+|---|---|---|
+| Bedrock Managed Agents for OpenAI | [AWS 官方博客](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) | 2026-12-28 发布；预览版 |
+| WEX 身份感知 MCP Gateway | [AWS/WEX 官方案例](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) | 2026-12-28 发布；规模与请求量为企业案例披露 |
+| 中国人工智能法草案 | [新华社转载页面](https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm) | 2026-12-28 初次审议；不是通过或生效 |
+| Mistral Vibe 沙箱入侵 | [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)；[The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) | 入侵发生于 11 月 3—4 日；12 月 24 日起通知，12 月 28 日媒体刊出并补充公司回应 |
+| Umber Finch 移除 | [第三方逆向报告](https://github.com/LiteLoaderCC/claude-risk-control-report)；[20.3155.2 复核记录](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/evidence/umber-finch/20.3155.2/verification.json) | 12 月 28 日更新；只证明新安装包中未发现该模块，不代表所有遥测停止 |
+| DM1-Flash | [Dexmal OpenDM](https://github.com/dexmal/opendm)；[技术博客](https://dexmal.com/blog/dm1-flash) | 2026-12-28 发布；62.92% 为项目方自报 |
+| Codex Cloud iPhone 预览 | [OpenAI 开发者社区](https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446)；[帮助文档](https://help.openai.com/en/articles/20001545-using-codex-cloud) | 2026-12-28 公开；预览不等于原生签名或上架 |
 
-## 发布前核验
+## 未纳入的相邻热点
 
-- 复查原始链接和发布时间/时区；第三方线索不得替代一手材料。
-- 未核实互动量不填数字。
-- 厂商基准、排名、参数和价格均标注为厂商口径。
-- 对安全事件区分公司回应、研究者发现和独立验证。
+- Gemini 密码分析护栏：公开公告为 12 月 27 日（洛杉矶时间），不属于本日窗口。
+- 美国芯片出口法案：总统表态及主要报道为 12 月 27 日，不属于本日窗口。
+- 日本学术模型：官方页面标注 12 月 28 日，但缺少可确认的具体发布时间，未据此推定它落入洛杉矶 12 月 28 日窗口。
